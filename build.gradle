@@ -129,7 +129,7 @@ dependencies {
 	modImplementation "thelm.packagedauto:PackagedAuto-1.19.2:3.2.18.57"
 	modImplementation "mekanism:Mekanism:1.19.2-10.3.9.13"
 	modImplementation("net.mezzdev.config:mezz_config-1.19.2-forge:0.7.1") {transitive = false}
-	modImplementation("mezz.jei:jei-1.19.2-forge:11.68.0.1085") {transitive = false}
+	modImplementation("mezz.jei:jei-1.19.2-forge:11.81.0.1103") {transitive = false}
 	modImplementation "dev.emi:emi-forge:1.1.24+1.19.2"
 	modImplementation "appeng:appliedenergistics2-forge:12.9.12"
 	modImplementation "curse.maven:applied-mekanistics-574300:4734608"
